@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TixHub.API/TixHub.API.csproj" />
+    <Project Path="src/TixHub.Application/TixHub.Application.csproj" />
+    <Project Path="src/TixHub.Domain/TixHub.Domain.csproj" />
+    <Project Path="src/TixHub.Infrastructure/TixHub.Infrastructure.csproj" />
+  </Folder>
+</Solution>

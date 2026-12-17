@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\TixHub.API",
+    "\\src\\TixHub.Application",
+    "\\src\\TixHub.Domain",
+    "\\src\\TixHub.Domain\\Orders",
+    "\\src\\TixHub.Infrastructure"
+  ],
+  "SelectedNode": "\\src\\TixHub.Domain\\Orders\\SeatReservation.cs",
+  "PreviewInSolutionExplorer": false
+}

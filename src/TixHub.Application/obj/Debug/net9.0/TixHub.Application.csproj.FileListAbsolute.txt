@@ -1,0 +1,15 @@
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.Application.csproj.AssemblyReference.cache
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.Application.AssemblyInfoInputs.cache
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.Application.AssemblyInfo.cs
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.Application.csproj.CoreCompileInputs.cache
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\bin\Debug\net9.0\TixHub.Application.deps.json
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\bin\Debug\net9.0\TixHub.Application.dll
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\bin\Debug\net9.0\TixHub.Application.pdb
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\bin\Debug\net9.0\TixHub.Domain.dll
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\bin\Debug\net9.0\TixHub.Domain.pdb
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.A.E0104094.Up2Date
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.Application.dll
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\refint\TixHub.Application.dll
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\TixHub.Application.pdb
+C:\Users\nawal\.kiro\crew\workspace\TixHub\src\TixHub.Application\obj\Debug\net9.0\ref\TixHub.Application.dll
